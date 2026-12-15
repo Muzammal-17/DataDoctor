@@ -52,7 +52,7 @@ export default function App() {
       form.append('file', file)
 
       const response = await fetch(
-        'http://127.0.0.1:5000/api/upload',
+        `${API_BASE_URL}/api/upload`,
         {
           method: 'POST',
           body: form
@@ -113,7 +113,7 @@ export default function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:5000/api/clean/${dataset.id}`,
+        `${API_BASE_URL}/api/clean/${dataset.id}`,
         {
           method: 'POST',
           headers: {
@@ -159,7 +159,7 @@ export default function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:5000/api/analyze/${dataset.id}`
+        `${API_BASE_URL}/api/analyze/${dataset.id}`
       )
 
       const result = await response.json()
@@ -185,7 +185,7 @@ export default function App() {
     if (!dataset) return
 
     window.open(
-      `http://127.0.0.1:5000/api/export/${dataset.id}`,
+      `${API_BASE_URL}/api/export/${dataset.id}`,
       '_blank'
     )
   }
@@ -199,7 +199,7 @@ export default function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:5000/api/report/${dataset.id}`
+        `${API_BASE_URL}/api/report/${dataset.id}`
       )
 
       const result = await response.json()
