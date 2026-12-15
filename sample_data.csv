@@ -1,0 +1,11 @@
+Name,Age,Salary,Department,JoinDate,City
+" Alice ",25,45000,IT,2024-01-15,Chennai
+bob,29,52000,it,15/02/2024,Coimbatore
+BOB,29,52000,IT,2024/02/15,Coimbatore
+Charlie,,61000,Finance,2024-03-10,Salem
+Diana,34,72000,HR,not-a-date,Madurai
+Evan,28,50000,IT,2024-04-01," Chennai "
+Fatima,31,68000,Finance,2024-04-18,Trichy
+George,120,990000,HR,2024-05-20,Erode
+Hannah,26,,IT,2024-06-02,Chennai
+Ivy,27,48000,Finance,2024-06-15,Salem
