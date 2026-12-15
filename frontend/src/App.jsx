@@ -141,9 +141,9 @@ export default function App() {
         ]
       }))
 
-      setMsg('Cleaning applied. Check the comparison below.')
+      setMsg('Cleaning Applied. Check the comparison below.')
     } catch (error) {
-      setErr(error.message || 'Could not clean the dataset.')
+      setErr(error.message || 'Could not clean the Dataset.')
     } finally {
       setBusy(false)
     }
@@ -275,7 +275,7 @@ export default function App() {
       <section className="hero">
         <div>
           <small>DATA QUALITY WORKSPACE</small>
-          <h2>Find issues. Clean data. Measure the difference.</h2>
+          <h2>Find Issues. Clean Data. Measure the Difference.</h2>
           <p>
             Upload a CSV to identify missing values, duplicate rows,
             numeric outliers, and common text/date-format inconsistencies.
@@ -336,14 +336,14 @@ export default function App() {
                 Refresh analysis
               </button>
               <button onClick={exportCsv} disabled={busy}>
-                Export cleaned CSV ↓
+                Export Cleaned CSV ↓
               </button>
               <button
                 className="light"
                 onClick={report}
                 disabled={busy}
               >
-                Download JSON report ↓
+                Download JSON Report ↓
               </button>
             </div>
           </div>
@@ -386,7 +386,7 @@ export default function App() {
 
           <div className="columns">
             <section className="panel">
-              <h3>Missing value distribution</h3>
+              <h3>Missing Value Distribution</h3>
               <p className="sub">Based on original data</p>
 
               {chart && (
@@ -450,7 +450,7 @@ export default function App() {
 
           <section className="panel">
             <small className="eyebrow">CLEANING CONTROLS</small>
-            <h3>Choose cleaning actions</h3>
+            <h3>Choose Cleaning Actions</h3>
             <p className="sub">
               Cleaning affects the working copy; original data is retained
               for comparison.
@@ -572,7 +572,7 @@ export default function App() {
             <div className="panel-title">
               <div>
                 <small className="eyebrow">BEFORE & AFTER</small>
-                <h3>Cleaning impact comparison</h3>
+                <h3>Cleaning Impact Comparison</h3>
                 <p className="sub">
                   Original upload versus current cleaned data.
                 </p>
@@ -646,7 +646,7 @@ export default function App() {
 
           <div className="columns">
             <section className="panel">
-              <h3>Format consistency checks</h3>
+              <h3>Format Consistency Checks</h3>
               <p className="sub">
                 Heuristic results; manually confirm suggested fixes.
               </p>
@@ -684,7 +684,7 @@ export default function App() {
             </section>
 
             <section className="panel">
-              <h3>Cleaning activity log</h3>
+              <h3>Cleaning Activity Log</h3>
               <p className="sub">Actions applied during this session</p>
 
               {!data.actions?.length ? (
@@ -710,7 +710,7 @@ export default function App() {
           </div>
 
           <section className="panel">
-            <h3>Cleaned data preview</h3>
+            <h3>Cleaned Data Preview</h3>
             <p className="sub">
               Showing {preview?.shown_rows || 0} of {preview?.total_rows || 0}{' '}
               rows.
