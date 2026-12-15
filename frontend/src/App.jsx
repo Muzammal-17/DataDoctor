@@ -270,7 +270,6 @@ export default function App() {
           <h1>DataDoctor</h1>
           <p>Automated Dataset Quality Analyzer</p>
         </div>
-        <span className="tag">MCA Mini Project · Enhanced</span>
       </header>
 
       <section className="hero">
